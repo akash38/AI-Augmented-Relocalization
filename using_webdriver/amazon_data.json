@@ -1,0 +1,998 @@
+[
+  {
+    "element_id": "links_0",
+    "element_type": "links",
+    "tag_name": "a",
+    "text": "",
+    "attributes": {
+      "name": "top"
+    }
+  },
+  {
+    "element_id": "links_1",
+    "element_type": "links",
+    "tag_name": "a",
+    "text": "Amazon",
+    "attributes": {
+      "id": "nav-logo",
+      "class": "nav_a nav-sprite",
+      "href": "http://www.amazon.in/",
+      "alt": "Amazon"
+    }
+  },
+  {
+    "element_id": "links_2",
+    "element_type": "links",
+    "tag_name": "a",
+    "text": "Your Amazon.in",
+    "attributes": {
+      "id": "nav-your-amazon",
+      "class": "nav_a",
+      "href": "http://www.amazon.in/gp/yourstore/home"
+    }
+  },
+  {
+    "element_id": "links_3",
+    "element_type": "links",
+    "tag_name": "a",
+    "text": "Help",
+    "attributes": {
+      "class": "nav_a",
+      "href": "http://www.amazon.in/gp/help/customer/display.html..."
+    }
+  },
+  {
+    "element_id": "links_4",
+    "element_type": "links",
+    "tag_name": "a",
+    "text": "Contact Us",
+    "attributes": {
+      "class": "nav_a",
+      "href": "http://www.amazon.in/gp/help/contact-us/general-qu..."
+    }
+  },
+  {
+    "element_id": "links_5",
+    "element_type": "links",
+    "tag_name": "a",
+    "text": "Shop by\nDepartment",
+    "attributes": {
+      "id": "nav-shop-all-button",
+      "class": "nav_a nav-button-outer nav-menu-inactive",
+      "href": "http://www.amazon.in/gp/site-directory",
+      "alt": "Shop By Department"
+    }
+  },
+  {
+    "element_id": "links_6",
+    "element_type": "links",
+    "tag_name": "a",
+    "text": "Hello. Sign in\nYour Account",
+    "attributes": {
+      "id": "nav-your-account",
+      "class": "nav_a nav-button-outer nav-menu-inactive",
+      "href": "https://www.amazon.in/ap/signin?_encoding=UTF8&ope...",
+      "alt": "Your Account"
+    }
+  },
+  {
+    "element_id": "links_7",
+    "element_type": "links",
+    "tag_name": "a",
+    "text": "Cart\n0",
+    "attributes": {
+      "id": "nav-cart",
+      "class": "nav_a nav-button-outer nav-menu-inactive",
+      "href": "http://www.amazon.in/gp/cart/view.html",
+      "alt": "Shopping Cart"
+    }
+  },
+  {
+    "element_id": "links_8",
+    "element_type": "links",
+    "tag_name": "a",
+    "text": "Wish\nList",
+    "attributes": {
+      "id": "nav-wishlist",
+      "class": "nav_a nav-button-outer nav-menu-inactive",
+      "href": "http://www.amazon.in/gp/registry/wishlist",
+      "alt": "Wish List"
+    }
+  },
+  {
+    "element_id": "links_9",
+    "element_type": "links",
+    "tag_name": "a",
+    "text": "",
+    "attributes": {
+      "class": "nav_a"
+    }
+  },
+  {
+    "element_id": "links_10",
+    "element_type": "links",
+    "tag_name": "a",
+    "text": "",
+    "attributes": {
+      "class": "nav_a"
+    }
+  },
+  {
+    "element_id": "links_11",
+    "element_type": "links",
+    "tag_name": "a",
+    "text": "",
+    "attributes": {
+      "class": "nav_a"
+    }
+  },
+  {
+    "element_id": "links_12",
+    "element_type": "links",
+    "tag_name": "a",
+    "text": "Movies & TV",
+    "attributes": {
+      "href": "http://www.amazon.in/gp/bestsellers/dvd"
+    }
+  },
+  {
+    "element_id": "links_13",
+    "element_type": "links",
+    "tag_name": "a",
+    "text": "",
+    "attributes": {
+      "href": "http://www.amazon.in/Kai-Che-Sushant-Singh-Rajput/...",
+      "title": "Kai Po Che"
+    }
+  },
+  {
+    "element_id": "links_14",
+    "element_type": "links",
+    "tag_name": "a",
+    "text": "Kai Po Che",
+    "attributes": {
+      "class": "titleLink",
+      "href": "http://www.amazon.in/Kai-Che-Sushant-Singh-Rajput/...",
+      "title": "Kai Po Che"
+    }
+  },
+  {
+    "element_id": "links_15",
+    "element_type": "links",
+    "tag_name": "a",
+    "text": "",
+    "attributes": {
+      "href": "http://www.amazon.in/Student-Year-Sidhart-Malhotra...",
+      "title": "Student of the Year"
+    }
+  },
+  {
+    "element_id": "links_16",
+    "element_type": "links",
+    "tag_name": "a",
+    "text": "Student of the Year",
+    "attributes": {
+      "class": "titleLink",
+      "href": "http://www.amazon.in/Student-Year-Sidhart-Malhotra...",
+      "title": "Student of the Year"
+    }
+  },
+  {
+    "element_id": "links_17",
+    "element_type": "links",
+    "tag_name": "a",
+    "text": "",
+    "attributes": {
+      "href": "http://www.amazon.in/Barfi-Ranbir-Kapoor/dp/B00A48...",
+      "title": "Barfi!"
+    }
+  },
+  {
+    "element_id": "links_18",
+    "element_type": "links",
+    "tag_name": "a",
+    "text": "Barfi!",
+    "attributes": {
+      "class": "titleLink",
+      "href": "http://www.amazon.in/Barfi-Ranbir-Kapoor/dp/B00A48...",
+      "title": "Barfi!"
+    }
+  },
+  {
+    "element_id": "links_19",
+    "element_type": "links",
+    "tag_name": "a",
+    "text": "",
+    "attributes": {
+      "href": "http://www.amazon.in/Lion-King-Matthew-Broderick/d...",
+      "title": "Lion King"
+    }
+  },
+  {
+    "element_id": "links_20",
+    "element_type": "links",
+    "tag_name": "a",
+    "text": "Lion King",
+    "attributes": {
+      "class": "titleLink",
+      "href": "http://www.amazon.in/Lion-King-Matthew-Broderick/d...",
+      "title": "Lion King"
+    }
+  },
+  {
+    "element_id": "links_21",
+    "element_type": "links",
+    "tag_name": "a",
+    "text": "",
+    "attributes": {
+      "href": "http://www.amazon.in/Jab-Tak-Jaan-Shahrukh-Khan/dp...",
+      "title": "Jab Tak Hai Jaan"
+    }
+  },
+  {
+    "element_id": "links_22",
+    "element_type": "links",
+    "tag_name": "a",
+    "text": "Jab Tak Hai Jaan",
+    "attributes": {
+      "class": "titleLink",
+      "href": "http://www.amazon.in/Jab-Tak-Jaan-Shahrukh-Khan/dp...",
+      "title": "Jab Tak Hai Jaan"
+    }
+  },
+  {
+    "element_id": "links_23",
+    "element_type": "links",
+    "tag_name": "a",
+    "text": "See all bestsellers in Movies & TV",
+    "attributes": {
+      "href": "http://www.amazon.in/gp/bestsellers/dvd"
+    }
+  },
+  {
+    "element_id": "links_24",
+    "element_type": "links",
+    "tag_name": "a",
+    "text": "",
+    "attributes": {
+      "class": "nav_a nav_item",
+      "href": "http://www.amazon.in/Books/b?ie=UTF8&node=97638903..."
+    }
+  },
+  {
+    "element_id": "links_25",
+    "element_type": "links",
+    "tag_name": "a",
+    "text": "",
+    "attributes": {
+      "class": "nav_a nav_item",
+      "href": "http://www.amazon.in/gp/bestsellers/books"
+    }
+  },
+  {
+    "element_id": "links_26",
+    "element_type": "links",
+    "tag_name": "a",
+    "text": "",
+    "attributes": {
+      "class": "nav_a nav_item",
+      "href": "http://www.amazon.in/gp/new-releases/books"
+    }
+  },
+  {
+    "element_id": "links_27",
+    "element_type": "links",
+    "tag_name": "a",
+    "text": "",
+    "attributes": {
+      "class": "nav_a nav_item",
+      "href": "http://www.amazon.in/audio-books/b?ie=UTF8&node=18..."
+    }
+  },
+  {
+    "element_id": "links_28",
+    "element_type": "links",
+    "tag_name": "a",
+    "text": "",
+    "attributes": {
+      "class": "nav_a nav_item",
+      "href": "http://www.amazon.in/b?ie=UTF8&node=1890195031"
+    }
+  },
+  {
+    "element_id": "links_29",
+    "element_type": "links",
+    "tag_name": "a",
+    "text": "",
+    "attributes": {
+      "class": "nav_a nav_item",
+      "href": "http://www.amazon.in/literature-fiction-books/b?ie..."
+    }
+  },
+  {
+    "element_id": "links_30",
+    "element_type": "links",
+    "tag_name": "a",
+    "text": "",
+    "attributes": {
+      "class": "nav_a nav_item",
+      "href": "http://www.amazon.in/children-books/b?ie=UTF8&node..."
+    }
+  },
+  {
+    "element_id": "links_31",
+    "element_type": "links",
+    "tag_name": "a",
+    "text": "",
+    "attributes": {
+      "class": "nav_a nav_item",
+      "href": "http://www.amazon.in/digital-media-books/b?ie=UTF8..."
+    }
+  },
+  {
+    "element_id": "links_32",
+    "element_type": "links",
+    "tag_name": "a",
+    "text": "",
+    "attributes": {
+      "class": "nav_a nav_item",
+      "href": "http://www.amazon.in/business-economics-books/b?ie..."
+    }
+  },
+  {
+    "element_id": "links_33",
+    "element_type": "links",
+    "tag_name": "a",
+    "text": "",
+    "attributes": {
+      "class": "nav_a nav_item",
+      "href": "http://www.amazon.in/biographies/b?ie=UTF8&node=13..."
+    }
+  },
+  {
+    "element_id": "links_34",
+    "element_type": "links",
+    "tag_name": "a",
+    "text": "",
+    "attributes": {
+      "class": "nav_a nav_item",
+      "href": "http://www.amazon.in/movies-tv-shows/b?ie=UTF8&nod..."
+    }
+  },
+  {
+    "element_id": "links_35",
+    "element_type": "links",
+    "tag_name": "a",
+    "text": "",
+    "attributes": {
+      "class": "nav_a nav_item",
+      "href": "http://www.amazon.in/gp/bestsellers/dvd"
+    }
+  },
+  {
+    "element_id": "links_36",
+    "element_type": "links",
+    "tag_name": "a",
+    "text": "",
+    "attributes": {
+      "class": "nav_a nav_item",
+      "href": "http://www.amazon.in/gp/new-releases/dvd"
+    }
+  },
+  {
+    "element_id": "links_37",
+    "element_type": "links",
+    "tag_name": "a",
+    "text": "",
+    "attributes": {
+      "class": "nav_a nav_item",
+      "href": "http://www.amazon.in/s?ie=UTF8&page=1&rh=n%3A97641..."
+    }
+  },
+  {
+    "element_id": "links_38",
+    "element_type": "links",
+    "tag_name": "a",
+    "text": "",
+    "attributes": {
+      "class": "nav_a nav_item",
+      "href": "http://www.amazon.in/s?ie=UTF8&page=1&rh=n%3A97641..."
+    }
+  },
+  {
+    "element_id": "links_39",
+    "element_type": "links",
+    "tag_name": "a",
+    "text": "",
+    "attributes": {
+      "class": "nav_a nav_item",
+      "href": "http://www.amazon.in/blu-ray/b?ie=UTF8&node=157540..."
+    }
+  },
+  {
+    "element_id": "links_40",
+    "element_type": "links",
+    "tag_name": "a",
+    "text": "",
+    "attributes": {
+      "class": "nav_a nav_item",
+      "href": "http://www.amazon.in/tv-shows/b?ie=UTF8&node=13754..."
+    }
+  },
+  {
+    "element_id": "links_41",
+    "element_type": "links",
+    "tag_name": "a",
+    "text": "",
+    "attributes": {
+      "class": "nav_a nav_item",
+      "href": "http://www.amazon.in/s?ie=UTF8&page=1&rh=n%3A97641..."
+    }
+  },
+  {
+    "element_id": "links_42",
+    "element_type": "links",
+    "tag_name": "a",
+    "text": "",
+    "attributes": {
+      "class": "nav_a nav_item",
+      "href": "http://www.amazon.in/s?ie=UTF8&page=1&rh=n%3A97641..."
+    }
+  },
+  {
+    "element_id": "links_43",
+    "element_type": "links",
+    "tag_name": "a",
+    "text": "",
+    "attributes": {
+      "class": "nav_a nav_item",
+      "href": "http://www.amazon.in/s?ie=UTF8&page=1&rh=n%3A97641..."
+    }
+  },
+  {
+    "element_id": "links_44",
+    "element_type": "links",
+    "tag_name": "a",
+    "text": "",
+    "attributes": {
+      "class": "nav_a",
+      "href": "http://www.amazon.in/gp/feature.html?ie=UTF8&docId..."
+    }
+  },
+  {
+    "element_id": "links_45",
+    "element_type": "links",
+    "tag_name": "a",
+    "text": "",
+    "attributes": {
+      "class": "nav_a",
+      "href": "http://www.amazon.in/gp/site-directory"
+    }
+  },
+  {
+    "element_id": "links_46",
+    "element_type": "links",
+    "tag_name": "a",
+    "text": "",
+    "attributes": {
+      "class": "nav-action-button nav-sprite",
+      "href": "https://www.amazon.in/ap/signin?_encoding=UTF8&ope..."
+    }
+  },
+  {
+    "element_id": "links_47",
+    "element_type": "links",
+    "tag_name": "a",
+    "text": "",
+    "attributes": {
+      "class": "nav_a",
+      "href": "https://www.amazon.in/ap/register?_encoding=UTF8&o..."
+    }
+  },
+  {
+    "element_id": "links_48",
+    "element_type": "links",
+    "tag_name": "a",
+    "text": "",
+    "attributes": {
+      "class": "nav_a nav_a",
+      "href": "https://www.amazon.in/gp/css/homepage.html"
+    }
+  },
+  {
+    "element_id": "links_49",
+    "element_type": "links",
+    "tag_name": "a",
+    "text": "",
+    "attributes": {
+      "id": "nav_prefetch_yourorders",
+      "class": "nav_a nav_a",
+      "href": "https://www.amazon.in/gp/css/order-history"
+    }
+  },
+  {
+    "element_id": "images_0",
+    "element_type": "images",
+    "tag_name": "img",
+    "text": "",
+    "attributes": {
+      "src": "http://g-ecx.images-amazon.com/images/G/31/gno/bea..."
+    }
+  },
+  {
+    "element_id": "images_1",
+    "element_type": "images",
+    "tag_name": "img",
+    "text": "",
+    "attributes": {
+      "id": "nav_trans_pixel",
+      "src": "http://g-ecx.images-amazon.com/images/G/31/x-local..."
+    }
+  },
+  {
+    "element_id": "images_2",
+    "element_type": "images",
+    "tag_name": "img",
+    "text": "",
+    "attributes": {
+      "src": "http://g-ecx.images-amazon.com/images/G/31/img13/r...",
+      "alt": "Free Delivery promotion on items fulfilled by Amaz..."
+    }
+  },
+  {
+    "element_id": "images_3",
+    "element_type": "images",
+    "tag_name": "img",
+    "text": "",
+    "attributes": {
+      "src": "http://g-ecx.images-amazon.com/images/G/31/img13/b...",
+      "alt": "Explore Indian Writing"
+    }
+  },
+  {
+    "element_id": "images_4",
+    "element_type": "images",
+    "tag_name": "img",
+    "text": "",
+    "attributes": {
+      "src": "http://g-ecx.images-amazon.com/images/G/31/img13/m...",
+      "alt": "Indian Cinema - Bollywood Classics"
+    }
+  },
+  {
+    "element_id": "images_5",
+    "element_type": "images",
+    "tag_name": "img",
+    "text": "",
+    "attributes": {
+      "src": "http://ecx.images-amazon.com/images/I/418rgzvYpdL....",
+      "alt": "Kai Po"
+    }
+  },
+  {
+    "element_id": "images_6",
+    "element_type": "images",
+    "tag_name": "img",
+    "text": "",
+    "attributes": {
+      "src": "http://g-ecx.images-amazon.com/images/G/31/video/i..."
+    }
+  },
+  {
+    "element_id": "images_7",
+    "element_type": "images",
+    "tag_name": "img",
+    "text": "",
+    "attributes": {
+      "src": "http://ecx.images-amazon.com/images/I/51N38pEEi%2B...",
+      "alt": "Student of"
+    }
+  },
+  {
+    "element_id": "images_8",
+    "element_type": "images",
+    "tag_name": "img",
+    "text": "",
+    "attributes": {
+      "src": "http://g-ecx.images-amazon.com/images/G/31/video/i..."
+    }
+  },
+  {
+    "element_id": "images_9",
+    "element_type": "images",
+    "tag_name": "img",
+    "text": "",
+    "attributes": {
+      "src": "http://ecx.images-amazon.com/images/I/41gfLL9IQdL....",
+      "alt": "Barfi "
+    }
+  },
+  {
+    "element_id": "images_10",
+    "element_type": "images",
+    "tag_name": "img",
+    "text": "",
+    "attributes": {
+      "src": "http://g-ecx.images-amazon.com/images/G/31/video/i..."
+    }
+  },
+  {
+    "element_id": "images_11",
+    "element_type": "images",
+    "tag_name": "img",
+    "text": "",
+    "attributes": {
+      "src": "http://ecx.images-amazon.com/images/I/41MqCdyhQ%2B...",
+      "alt": "Lion King"
+    }
+  },
+  {
+    "element_id": "images_12",
+    "element_type": "images",
+    "tag_name": "img",
+    "text": "",
+    "attributes": {
+      "src": "http://g-ecx.images-amazon.com/images/G/31/video/i..."
+    }
+  },
+  {
+    "element_id": "images_13",
+    "element_type": "images",
+    "tag_name": "img",
+    "text": "",
+    "attributes": {
+      "src": "http://ecx.images-amazon.com/images/I/31bmjZhr2KL....",
+      "alt": "Jab Tak"
+    }
+  },
+  {
+    "element_id": "images_14",
+    "element_type": "images",
+    "tag_name": "img",
+    "text": "",
+    "attributes": {
+      "src": "http://g-ecx.images-amazon.com/images/G/31/video/i..."
+    }
+  },
+  {
+    "element_id": "images_15",
+    "element_type": "images",
+    "tag_name": "img",
+    "text": "",
+    "attributes": {
+      "src": "http://g-ecx.images-amazon.com/images/G/31/img13/b...",
+      "alt": "Search Inside the Book"
+    }
+  },
+  {
+    "element_id": "images_16",
+    "element_type": "images",
+    "tag_name": "img",
+    "text": "",
+    "attributes": {
+      "src": "http://g-ecx.images-amazon.com/images/G/31/img13/r...",
+      "alt": "Shop with Confidence"
+    }
+  },
+  {
+    "element_id": "images_17",
+    "element_type": "images",
+    "tag_name": "img",
+    "text": "",
+    "attributes": {
+      "src": "http://g-ecx.images-amazon.com/images/G/31/img13/b...",
+      "alt": "Literature & Fiction"
+    }
+  },
+  {
+    "element_id": "images_18",
+    "element_type": "images",
+    "tag_name": "img",
+    "text": "",
+    "attributes": {
+      "src": "http://g-ecx.images-amazon.com/images/G/31/img13/b...",
+      "alt": "Biographies & True..."
+    }
+  },
+  {
+    "element_id": "images_19",
+    "element_type": "images",
+    "tag_name": "img",
+    "text": "",
+    "attributes": {
+      "src": "http://g-ecx.images-amazon.com/images/G/31/img13/b...",
+      "alt": "Children's Books"
+    }
+  },
+  {
+    "element_id": "images_20",
+    "element_type": "images",
+    "tag_name": "img",
+    "text": "",
+    "attributes": {
+      "src": "http://g-ecx.images-amazon.com/images/G/31/img13/b...",
+      "alt": "Business & Economics"
+    }
+  },
+  {
+    "element_id": "images_21",
+    "element_type": "images",
+    "tag_name": "img",
+    "text": "",
+    "attributes": {
+      "src": "http://g-ecx.images-amazon.com/images/G/31/img13/b...",
+      "alt": "Computing & Digital..."
+    }
+  },
+  {
+    "element_id": "images_22",
+    "element_type": "images",
+    "tag_name": "img",
+    "text": "",
+    "attributes": {
+      "src": "http://g-ecx.images-amazon.com/images/G/31/img13/b...",
+      "alt": "Indian Writing"
+    }
+  },
+  {
+    "element_id": "images_23",
+    "element_type": "images",
+    "tag_name": "img",
+    "text": "",
+    "attributes": {
+      "src": "http://g-ecx.images-amazon.com/images/G/31/img13/m...",
+      "alt": "Action in Hindi"
+    }
+  },
+  {
+    "element_id": "images_24",
+    "element_type": "images",
+    "tag_name": "img",
+    "text": "",
+    "attributes": {
+      "src": "http://g-ecx.images-amazon.com/images/G/31/img13/m...",
+      "alt": "Comedy in Hindi"
+    }
+  },
+  {
+    "element_id": "images_25",
+    "element_type": "images",
+    "tag_name": "img",
+    "text": "",
+    "attributes": {
+      "src": "http://g-ecx.images-amazon.com/images/G/31/img13/m...",
+      "alt": "Romance in Hindi"
+    }
+  },
+  {
+    "element_id": "images_26",
+    "element_type": "images",
+    "tag_name": "img",
+    "text": "",
+    "attributes": {
+      "src": "http://g-ecx.images-amazon.com/images/G/31/img13/m...",
+      "alt": "Action in English"
+    }
+  },
+  {
+    "element_id": "images_27",
+    "element_type": "images",
+    "tag_name": "img",
+    "text": "",
+    "attributes": {
+      "src": "http://g-ecx.images-amazon.com/images/G/31/img13/m...",
+      "alt": "Comedy in English"
+    }
+  },
+  {
+    "element_id": "images_28",
+    "element_type": "images",
+    "tag_name": "img",
+    "text": "",
+    "attributes": {
+      "src": "http://g-ecx.images-amazon.com/images/G/31/img13/m...",
+      "alt": "Crime & Thriller..."
+    }
+  },
+  {
+    "element_id": "images_29",
+    "element_type": "images",
+    "tag_name": "img",
+    "text": "",
+    "attributes": {
+      "src": "http://ecx.images-amazon.com/images/I/51WmNgCQdkL...."
+    }
+  },
+  {
+    "element_id": "images_30",
+    "element_type": "images",
+    "tag_name": "img",
+    "text": "",
+    "attributes": {
+      "src": "http://ecx.images-amazon.com/images/I/41RHOWxoPWL...."
+    }
+  },
+  {
+    "element_id": "images_31",
+    "element_type": "images",
+    "tag_name": "img",
+    "text": "",
+    "attributes": {
+      "src": "http://ecx.images-amazon.com/images/I/51EPwZifjvL...."
+    }
+  },
+  {
+    "element_id": "images_32",
+    "element_type": "images",
+    "tag_name": "img",
+    "text": "",
+    "attributes": {
+      "src": "http://g-ecx.images-amazon.com/images/G/31/x-local..."
+    }
+  },
+  {
+    "element_id": "images_33",
+    "element_type": "images",
+    "tag_name": "img",
+    "text": "",
+    "attributes": {
+      "src": "http://g-ecx.images-amazon.com/images/G/31/x-local..."
+    }
+  },
+  {
+    "element_id": "images_34",
+    "element_type": "images",
+    "tag_name": "img",
+    "text": "",
+    "attributes": {
+      "src": "http://g-ecx.images-amazon.com/images/G/31/x-local..."
+    }
+  },
+  {
+    "element_id": "images_35",
+    "element_type": "images",
+    "tag_name": "img",
+    "text": "",
+    "attributes": {
+      "src": "http://g-ecx.images-amazon.com/images/G/31/x-local..."
+    }
+  },
+  {
+    "element_id": "images_36",
+    "element_type": "images",
+    "tag_name": "img",
+    "text": "",
+    "attributes": {
+      "src": "http://ecx.images-amazon.com/images/I/31Xac3XtwNL...."
+    }
+  },
+  {
+    "element_id": "images_37",
+    "element_type": "images",
+    "tag_name": "img",
+    "text": "",
+    "attributes": {
+      "src": "http://ecx.images-amazon.com/images/I/51sqSZ1beML...."
+    }
+  },
+  {
+    "element_id": "images_38",
+    "element_type": "images",
+    "tag_name": "img",
+    "text": "",
+    "attributes": {
+      "src": "http://ecx.images-amazon.com/images/I/21kHaGlRNIL...."
+    }
+  },
+  {
+    "element_id": "images_39",
+    "element_type": "images",
+    "tag_name": "img",
+    "text": "",
+    "attributes": {
+      "src": "http://g-ecx.images-amazon.com/images/G/31/x-local..."
+    }
+  },
+  {
+    "element_id": "images_40",
+    "element_type": "images",
+    "tag_name": "img",
+    "text": "",
+    "attributes": {
+      "src": "http://g-ecx.images-amazon.com/images/G/31/x-local..."
+    }
+  },
+  {
+    "element_id": "images_41",
+    "element_type": "images",
+    "tag_name": "img",
+    "text": "",
+    "attributes": {
+      "src": "http://g-ecx.images-amazon.com/images/G/31/x-local..."
+    }
+  },
+  {
+    "element_id": "images_42",
+    "element_type": "images",
+    "tag_name": "img",
+    "text": "",
+    "attributes": {
+      "src": "http://g-ecx.images-amazon.com/images/G/31/x-local..."
+    }
+  },
+  {
+    "element_id": "images_43",
+    "element_type": "images",
+    "tag_name": "img",
+    "text": "",
+    "attributes": {
+      "src": "http://g-ecx.images-amazon.com/images/G/31/gno/ima...",
+      "alt": "amazon.in"
+    }
+  },
+  {
+    "element_id": "inputs_0",
+    "element_type": "inputs",
+    "tag_name": "input",
+    "text": "",
+    "attributes": {
+      "id": "twotabsearchtextbox",
+      "name": "field-keywords",
+      "type": "text",
+      "title": "Search For"
+    }
+  },
+  {
+    "element_id": "inputs_1",
+    "element_type": "inputs",
+    "tag_name": "input",
+    "text": "",
+    "attributes": {
+      "class": "nav-submit-input",
+      "type": "submit",
+      "title": "Go"
+    }
+  },
+  {
+    "element_id": "headings_0",
+    "element_type": "headings",
+    "tag_name": "h2",
+    "text": "Bestsellers",
+    "attributes": {}
+  },
+  {
+    "element_id": "headings_1",
+    "element_type": "headings",
+    "tag_name": "h2",
+    "text": "Explore Genres in Books",
+    "attributes": {}
+  },
+  {
+    "element_id": "headings_2",
+    "element_type": "headings",
+    "tag_name": "h2",
+    "text": "Explore Genres in Movies & TV",
+    "attributes": {}
+  },
+  {
+    "element_id": "headings_3",
+    "element_type": "headings",
+    "tag_name": "h2",
+    "text": "What Other Customers Are Looking At Right Now",
+    "attributes": {}
+  },
+  {
+    "element_id": "headings_4",
+    "element_type": "headings",
+    "tag_name": "h2",
+    "text": "Books Bestsellers",
+    "attributes": {}
+  },
+  {
+    "element_id": "headings_5",
+    "element_type": "headings",
+    "tag_name": "h2",
+    "text": "About Us",
+    "attributes": {}
+  }
+]

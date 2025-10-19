@@ -1,0 +1,187 @@
+element_id,element_type,tag_name,text,is_displayed,is_enabled,has_id,has_class,id_value,class_value,href,src,alt,title,extraction_method,relocalization_priority
+navigation_links_0,navigation_links,a,Amazon,True,True,True,True,nav-logo,nav_a nav-sprite,http://www.amazon.in/,,Amazon,,selenium,9
+navigation_links_1,navigation_links,a,Your Amazon.in,True,True,True,True,nav-your-amazon,nav_a,http://www.amazon.in/gp/yourstore/home,,,,selenium,9
+navigation_links_2,navigation_links,a,Help,True,True,False,True,,nav_a,http://www.amazon.in/gp/help/customer/display.html?ie=UTF8&nodeId=200507590,,,,selenium,6
+navigation_links_3,navigation_links,a,Contact Us,True,True,False,True,,nav_a,http://www.amazon.in/gp/help/contact-us/general-questions.html,,,,selenium,6
+navigation_links_4,navigation_links,a,"Shop by
+Department",True,True,True,True,nav-shop-all-button,nav_a nav-button-outer nav-menu-inactive,http://www.amazon.in/gp/site-directory,,Shop By Department,,selenium,9
+navigation_links_5,navigation_links,a,"Hello. Sign in
+Your Account",True,True,True,True,nav-your-account,nav_a nav-button-outer nav-menu-inactive,https://www.amazon.in/ap/signin?_encoding=UTF8&openid.assoc_handle=inflex&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.mode=checkid_setup&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0&openid.ns.pape=http%3A%2F%2Fspecs.openid.net%2Fextensions%2Fpape%2F1.0&openid.pape.max_auth_age=0&openid.return_to=https%3A%2F%2Fwww.amazon.in%2Fgp%2Fcss%2Fhomepage.html%3Fie%3DUTF8%26ref_%3Dgno_yam_ya,,Your Account,,selenium,9
+navigation_links_6,navigation_links,a,"Cart
+0",True,True,True,True,nav-cart,nav_a nav-button-outer nav-menu-inactive,http://www.amazon.in/gp/cart/view.html,,Shopping Cart,,selenium,9
+navigation_links_7,navigation_links,a,"Wish
+List",True,True,True,True,nav-wishlist,nav_a nav-button-outer nav-menu-inactive,http://www.amazon.in/gp/registry/wishlist,,Wish List,,selenium,9
+navigation_links_8,navigation_links,a,,False,True,False,True,,nav_a,,,,,selenium,5
+navigation_links_9,navigation_links,a,,False,True,False,True,,nav_a,,,,,selenium,5
+navigation_links_10,navigation_links,a,,False,True,False,True,,nav_a,,,,,selenium,5
+navigation_links_11,navigation_links,a,,False,True,False,True,,nav_a nav_item,http://www.amazon.in/Books/b?ie=UTF8&node=976389031,,,,selenium,5
+navigation_links_12,navigation_links,a,,False,True,False,True,,nav_a nav_item,http://www.amazon.in/gp/bestsellers/books,,,,selenium,5
+navigation_links_13,navigation_links,a,,False,True,False,True,,nav_a nav_item,http://www.amazon.in/gp/new-releases/books,,,,selenium,5
+navigation_links_14,navigation_links,a,,False,True,False,True,,nav_a nav_item,http://www.amazon.in/audio-books/b?ie=UTF8&node=1890215031,,,,selenium,5
+navigation_links_15,navigation_links,a,,False,True,False,True,,nav_a nav_item,http://www.amazon.in/b?ie=UTF8&node=1890195031,,,,selenium,5
+navigation_links_16,navigation_links,a,,False,True,False,True,,nav_a nav_item,http://www.amazon.in/literature-fiction-books/b?ie=UTF8&node=1318157031,,,,selenium,5
+navigation_links_17,navigation_links,a,,False,True,False,True,,nav_a nav_item,http://www.amazon.in/children-books/b?ie=UTF8&node=1318073031,,,,selenium,5
+navigation_links_18,navigation_links,a,,False,True,False,True,,nav_a nav_item,http://www.amazon.in/digital-media-books/b?ie=UTF8&node=1318105031,,,,selenium,5
+navigation_links_19,navigation_links,a,,False,True,False,True,,nav_a nav_item,http://www.amazon.in/business-economics-books/b?ie=UTF8&node=1318068031,,,,selenium,5
+navigation_links_20,navigation_links,a,,False,True,False,True,,nav_a nav_item,http://www.amazon.in/biographies/b?ie=UTF8&node=1318064031,,,,selenium,5
+navigation_links_21,navigation_links,a,,False,True,False,True,,nav_a nav_item,http://www.amazon.in/movies-tv-shows/b?ie=UTF8&node=976416031,,,,selenium,5
+navigation_links_22,navigation_links,a,,False,True,False,True,,nav_a nav_item,http://www.amazon.in/gp/bestsellers/dvd,,,,selenium,5
+navigation_links_23,navigation_links,a,,False,True,False,True,,nav_a nav_item,http://www.amazon.in/gp/new-releases/dvd,,,,selenium,5
+navigation_links_24,navigation_links,a,,False,True,False,True,,nav_a nav_item,http://www.amazon.in/s?ie=UTF8&page=1&rh=n%3A976416031%2Cp_n_feature_browse-bin%3A1467584031,,,,selenium,5
+navigation_links_25,navigation_links,a,,False,True,False,True,,nav_a nav_item,http://www.amazon.in/s?ie=UTF8&page=1&rh=n%3A976416031%2Cp_n_feature_browse-bin%3A1467559031,,,,selenium,5
+navigation_links_26,navigation_links,a,,False,True,False,True,,nav_a nav_item,http://www.amazon.in/blu-ray/b?ie=UTF8&node=1575405031,,,,selenium,5
+navigation_links_27,navigation_links,a,,False,True,False,True,,nav_a nav_item,http://www.amazon.in/tv-shows/b?ie=UTF8&node=1375485031,,,,selenium,5
+navigation_links_28,navigation_links,a,,False,True,False,True,,nav_a nav_item,http://www.amazon.in/s?ie=UTF8&page=1&rh=n%3A976416031%2Cp_n_theme_browse-bin%3A1467591031,,,,selenium,5
+navigation_links_29,navigation_links,a,,False,True,False,True,,nav_a nav_item,http://www.amazon.in/s?ie=UTF8&page=1&rh=n%3A976416031%2Cp_n_theme_browse-bin%3A1467606031,,,,selenium,5
+navigation_links_30,navigation_links,a,,False,True,False,True,,nav_a nav_item,http://www.amazon.in/s?ie=UTF8&page=1&rh=n%3A976416031%2Cp_n_theme_browse-bin%3A1467593031,,,,selenium,5
+navigation_links_31,navigation_links,a,,False,True,False,True,,nav_a,http://www.amazon.in/gp/feature.html?ie=UTF8&docId=1000719823,,,,selenium,5
+navigation_links_32,navigation_links,a,,False,True,False,True,,nav_a,http://www.amazon.in/gp/site-directory,,,,selenium,5
+navigation_links_33,navigation_links,a,,False,True,False,True,,nav-action-button nav-sprite,https://www.amazon.in/ap/signin?_encoding=UTF8&openid.assoc_handle=inflex&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.mode=checkid_setup&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0&openid.ns.pape=http%3A%2F%2Fspecs.openid.net%2Fextensions%2Fpape%2F1.0&openid.pape.max_auth_age=0&openid.return_to=https%3A%2F%2Fwww.amazon.in%2Fgp%2Fyourstore%2Fhome%3Fie%3DUTF8%26ref_%3Dgno_signin,,,,selenium,5
+navigation_links_34,navigation_links,a,,False,True,False,True,,nav_a,https://www.amazon.in/ap/register?_encoding=UTF8&openid.assoc_handle=inflex&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.mode=checkid_setup&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0&openid.ns.pape=http%3A%2F%2Fspecs.openid.net%2Fextensions%2Fpape%2F1.0&openid.pape.max_auth_age=0&openid.return_to=https%3A%2F%2Fwww.amazon.in%2Fgp%2Fyourstore%2Fhome%3Fie%3DUTF8%26ref_%3Dgno_newcust,,,,selenium,5
+navigation_links_35,navigation_links,a,,False,True,False,True,,nav_a nav_a,https://www.amazon.in/gp/css/homepage.html,,,,selenium,5
+navigation_links_36,navigation_links,a,,False,True,True,True,nav_prefetch_yourorders,nav_a nav_a,https://www.amazon.in/gp/css/order-history,,,,selenium,8
+navigation_links_37,navigation_links,a,,False,True,False,True,,nav_a nav_a,http://www.amazon.in/gp/registry/wishlist,,,,selenium,5
+navigation_links_38,navigation_links,a,,False,True,False,True,,nav_a nav_a,http://www.amazon.in/gp/yourstore,,,,selenium,5
+navigation_links_39,navigation_links,a,,False,True,False,True,,nav_a,https://www.amazon.in/ap/signin?_encoding=UTF8&openid.assoc_handle=inflex&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.mode=checkid_setup&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0&openid.ns.pape=http%3A%2F%2Fspecs.openid.net%2Fextensions%2Fpape%2F1.0&openid.pape.max_auth_age=0&openid.return_to=https%3A%2F%2Fwww.amazon.in%2Fgp%2Fyourstore%2Fhome%3Fie%3DUTF8%26ref_%3Dgno_signin_cart,,,,selenium,5
+navigation_links_40,navigation_links,a,,False,True,False,True,,nav_a,http://www.amazon.in/gp/cart/view.html?ie=UTF8&hasWorkingJavascript=1,,,,selenium,5
+navigation_links_41,navigation_links,a,,False,True,False,True,,nav_a nav-try-again,javascript:void(0);,,,,selenium,5
+navigation_links_42,navigation_links,a,,False,True,True,True,nav-cart-menu-button,nav-action-button nav-sprite,http://www.amazon.in/gp/cart/view.html?ie=UTF8&hasWorkingJavascript=1,,,,selenium,8
+navigation_links_43,navigation_links,a,,False,True,False,True,,nav_a nav_a,http://www.amazon.in/gp/wishlist,,,,selenium,5
+navigation_links_44,navigation_links,a,,False,True,False,True,,nav_a nav_a,http://www.amazon.in/gp/registry/search.html?ie=UTF8&type=wishlist,,,,selenium,5
+navigation_links_45,navigation_links,a,,False,True,False,True,,nav_a nav_a,http://www.amazon.in/wishlist/universal,,,,selenium,5
+navigation_links_46,navigation_links,a,About Us,True,True,False,False,,,http://www.amazon.in/b?ie=UTF8&node=1592138031,,,,selenium,4
+navigation_links_47,navigation_links,a,Careers,True,True,False,False,,,http://india.amazon.com/,,,,selenium,4
+navigation_links_48,navigation_links,a,Press Releases,True,True,False,False,,,http://www.amazon.in/b?ie=UTF8&node=1592137031,,,,selenium,4
+navigation_links_49,navigation_links,a,Sell on Amazon,True,True,False,False,,,http://services.amazon.in/,,,,selenium,4
+navigation_links_50,navigation_links,a,Your Account,True,True,False,False,,,http://www.amazon.in/gp/css/homepage.html,,,,selenium,4
+navigation_links_51,navigation_links,a,Delivery Speeds & Charges,True,True,False,False,,,http://www.amazon.in/gp/help/customer/display.html?ie=UTF8&nodeId=200534000,,,,selenium,4
+navigation_links_52,navigation_links,a,Returns Are Easy,True,True,False,False,,,http://www.amazon.in/gp/css/returns/homepage.html,,,,selenium,4
+navigation_links_53,navigation_links,a,Shop with Confidence,True,True,False,False,,,http://www.amazon.in/gp/help/customer/display.html?ie=UTF8&nodeId=201083470,,,,selenium,4
+navigation_links_54,navigation_links,a,Help,True,True,False,False,,,http://www.amazon.in/gp/help/customer/display.html?ie=UTF8&nodeId=200507590,,,,selenium,4
+navigation_links_55,navigation_links,a,,True,True,False,False,,,http://www.amazon.in/,,,,selenium,4
+navigation_links_56,navigation_links,a,Brazil,True,True,False,False,,,http://www.amazon.com.br/,,,,selenium,4
+navigation_links_57,navigation_links,a,Canada,True,True,False,False,,,http://www.amazon.ca/,,,,selenium,4
+navigation_links_58,navigation_links,a,China,True,True,False,False,,,http://www.amazon.cn/,,,,selenium,4
+navigation_links_59,navigation_links,a,France,True,True,False,False,,,http://www.amazon.fr/,,,,selenium,4
+navigation_links_60,navigation_links,a,Germany,True,True,False,False,,,http://www.amazon.de/,,,,selenium,4
+navigation_links_61,navigation_links,a,Italy,True,True,False,False,,,http://www.amazon.it/,,,,selenium,4
+navigation_links_62,navigation_links,a,Japan,True,True,False,False,,,http://www.amazon.co.jp/,,,,selenium,4
+navigation_links_63,navigation_links,a,Spain,True,True,False,False,,,http://www.amazon.es/,,,,selenium,4
+navigation_links_64,navigation_links,a,United Kingdom,True,True,False,False,,,http://www.amazon.co.uk/,,,,selenium,4
+navigation_links_65,navigation_links,a,United States,True,True,False,False,,,http://www.amazon.com/,,,,selenium,4
+navigation_links_66,navigation_links,a,AbeBooks,True,True,False,False,,,http://www.abebooks.com/,,,,selenium,4
+navigation_links_67,navigation_links,a,Audible,True,True,False,False,,,http://www.audible.com/,,,,selenium,4
+navigation_links_68,navigation_links,a,DPReview,True,True,False,False,,,http://www.dpreview.in/,,,,selenium,4
+navigation_links_69,navigation_links,a,IMDb,True,True,False,False,,,http://www.imdb.in/,,,,selenium,4
+navigation_links_70,navigation_links,a,Junglee,True,True,False,False,,,http://www.junglee.com/,,,,selenium,4
+navigation_links_71,navigation_links,a,MYHABIT,True,True,False,False,,,http://www.myhabit.com/,,,,selenium,4
+navigation_links_72,navigation_links,a,Shopbop,True,True,False,False,,,http://www.shopbop.com/,,,,selenium,4
+navigation_links_73,navigation_links,a,Conditions of Use & Sale,True,True,False,False,,,http://www.amazon.in/gp/help/customer/display.html?ie=UTF8&nodeId=200545940,,,,selenium,4
+navigation_links_74,navigation_links,a,Privacy Notice,True,True,False,False,,,http://www.amazon.in/gp/help/customer/display.html?ie=UTF8&nodeId=200534380,,,,selenium,4
+buttons_0,buttons,input,,True,True,False,True,,nav-submit-input,,,,Go,selenium,6
+images_0,images,img,,False,True,False,False,,,,http://g-ecx.images-amazon.com/images/G/31/gno/beacon/BeaconSprite-IN-02._V393500306_.png,,,selenium,2
+images_1,images,img,,False,True,True,False,nav_trans_pixel,,,http://g-ecx.images-amazon.com/images/G/31/x-locale/common/transparent-pixel._V386942716_.gif,,,selenium,5
+images_2,images,img,,True,True,False,False,,,,http://g-ecx.images-amazon.com/images/G/31/img13/rcx-events/right-column/Free_Shipping_R1_300x120._V383716983_.jpg,Free Delivery promotion on items fulfilled by Amazon for a limited period,,selenium,3
+images_3,images,img,,True,True,False,False,,,,http://g-ecx.images-amazon.com/images/G/31/img13/books/in_books_02-05-2013_indian-authors_300-final._V385592944_.png,Explore Indian Writing,,selenium,3
+images_4,images,img,,True,True,False,False,,,,http://g-ecx.images-amazon.com/images/G/31/img13/movies-tv/2013-05/in_dvd_07-05-2013_bollywood_300._V385756415_.png,Indian Cinema - Bollywood Classics,,selenium,3
+images_5,images,img,,True,True,False,False,,,,http://ecx.images-amazon.com/images/I/418rgzvYpdL._SL75_.jpg,Kai Po,,selenium,3
+images_6,images,img,,True,True,False,False,,,,http://g-ecx.images-amazon.com/images/G/31/video/icons/dvd._V138349022_.gif,,,selenium,3
+images_7,images,img,,True,True,False,False,,,,http://ecx.images-amazon.com/images/I/51N38pEEi%2BL._SL75_.jpg,Student of,,selenium,3
+images_8,images,img,,True,True,False,False,,,,http://g-ecx.images-amazon.com/images/G/31/video/icons/dvd._V138349022_.gif,,,selenium,3
+images_9,images,img,,True,True,False,False,,,,http://ecx.images-amazon.com/images/I/41gfLL9IQdL._SL75_.jpg,Barfi ,,selenium,3
+images_10,images,img,,True,True,False,False,,,,http://g-ecx.images-amazon.com/images/G/31/video/icons/dvd._V138349022_.gif,,,selenium,3
+images_11,images,img,,True,True,False,False,,,,http://ecx.images-amazon.com/images/I/41MqCdyhQ%2BL._SL75_.jpg,Lion King,,selenium,3
+images_12,images,img,,True,True,False,False,,,,http://g-ecx.images-amazon.com/images/G/31/video/icons/dvd._V138349022_.gif,,,selenium,3
+images_13,images,img,,True,True,False,False,,,,http://ecx.images-amazon.com/images/I/31bmjZhr2KL._SL75_.jpg,Jab Tak,,selenium,3
+images_14,images,img,,True,True,False,False,,,,http://g-ecx.images-amazon.com/images/G/31/video/icons/dvd._V138349022_.gif,,,selenium,3
+images_15,images,img,,True,True,False,False,,,,http://g-ecx.images-amazon.com/images/G/31/img13/books/SITB_Education_31-05-2013_roto_amended._V383676830_.png,Search Inside the Book,,selenium,3
+images_16,images,img,,True,True,False,False,,,,http://g-ecx.images-amazon.com/images/G/31/img13/rcx-events/bunkbed/ShopWithConfidencetick_660x180._V383543617_.jpg,Shop with Confidence,,selenium,3
+images_17,images,img,,True,True,False,False,,,,http://g-ecx.images-amazon.com/images/G/31/img13/books/asinfaceouts/in_books_29-05-13_HP-1_120._SL120_V383013810_.png,Literature & Fiction,,selenium,3
+images_18,images,img,,True,True,False,False,,,,http://g-ecx.images-amazon.com/images/G/31/img13/books/asinfaceouts/in_books_29-05-13_HP-2_120._SL120_V383013775_.png,Biographies & True...,,selenium,3
+images_19,images,img,,True,True,False,False,,,,http://g-ecx.images-amazon.com/images/G/31/img13/books/asinfaceouts/in_books_29-05-13_HP-3_120._SL120_V383013811_.png,Children's Books,,selenium,3
+images_20,images,img,,False,True,False,False,,,,http://g-ecx.images-amazon.com/images/G/31/img13/books/asinfaceouts/in_books_29-05-13_HP-4_120._SL120_V383013813_.png,Business & Economics,,selenium,2
+images_21,images,img,,False,True,False,False,,,,http://g-ecx.images-amazon.com/images/G/31/img13/books/asinfaceouts/in_books_29-05-13_HP-5_120._SL120_V383013815_.png,Computing & Digital...,,selenium,2
+images_22,images,img,,False,True,False,False,,,,http://g-ecx.images-amazon.com/images/G/31/img13/books/asinfaceouts/in_books_29-05-13_HP-6_120._SL120_V383013814_.png,Indian Writing,,selenium,2
+images_23,images,img,,True,True,False,False,,,,http://g-ecx.images-amazon.com/images/G/31/img13/movies-tv/2013-05/120_3._SL120_V383387720_.png,Action in Hindi,,selenium,3
+images_24,images,img,,True,True,False,False,,,,http://g-ecx.images-amazon.com/images/G/31/img13/movies-tv/2013-05/120_4._SL120_V383387719_.png,Comedy in Hindi,,selenium,3
+images_25,images,img,,True,True,False,False,,,,http://g-ecx.images-amazon.com/images/G/31/img13/movies-tv/2013-05/Hindi_Romance._SL120_V383438381_.jpg,Romance in Hindi,,selenium,3
+images_26,images,img,,False,True,False,False,,,,http://g-ecx.images-amazon.com/images/G/31/img13/movies-tv/2013-05/120_2._SL120_V383387722_.png,Action in English,,selenium,2
+images_27,images,img,,False,True,False,False,,,,http://g-ecx.images-amazon.com/images/G/31/img13/movies-tv/2013-05/120_5._SL120_V383387719_.png,Comedy in English,,selenium,2
+images_28,images,img,,False,True,False,False,,,,http://g-ecx.images-amazon.com/images/G/31/img13/movies-tv/2013-05/120_6._SL120_V383387721_.png,Crime & Thriller...,,selenium,2
+images_29,images,img,,True,True,False,False,,,,"http://ecx.images-amazon.com/images/I/51WmNgCQdkL._SL500_PIsitb-sticker-arrow-big,TopRight,35,-73_SL135_OU31_.jpg",,,selenium,3
+images_30,images,img,,True,True,False,False,,,,http://ecx.images-amazon.com/images/I/41RHOWxoPWL._SL135_.jpg,,,selenium,3
+images_31,images,img,,True,True,False,False,,,,"http://ecx.images-amazon.com/images/I/51EPwZifjvL._SL500_PIsitb-sticker-arrow-big,TopRight,35,-73_SL135_OU31_.jpg",,,selenium,3
+images_32,images,img,,True,True,False,False,,,,http://g-ecx.images-amazon.com/images/G/31/x-locale/common/transparent-pixel._V192234675_.gif,,,selenium,3
+images_33,images,img,,False,True,False,False,,,,http://g-ecx.images-amazon.com/images/G/31/x-locale/common/transparent-pixel._V192234675_.gif,,,selenium,2
+images_34,images,img,,False,True,False,False,,,,http://g-ecx.images-amazon.com/images/G/31/x-locale/common/transparent-pixel._V192234675_.gif,,,selenium,2
+images_35,images,img,,False,True,False,False,,,,http://g-ecx.images-amazon.com/images/G/31/x-locale/common/transparent-pixel._V192234675_.gif,,,selenium,2
+images_36,images,img,,True,True,False,False,,,,http://ecx.images-amazon.com/images/I/31Xac3XtwNL._SL135_.jpg,,,selenium,3
+images_37,images,img,,True,True,False,False,,,,http://ecx.images-amazon.com/images/I/51sqSZ1beML._SL135_.jpg,,,selenium,3
+images_38,images,img,,True,True,False,False,,,,http://ecx.images-amazon.com/images/I/21kHaGlRNIL._SL135_.jpg,,,selenium,3
+images_39,images,img,,True,True,False,False,,,,http://g-ecx.images-amazon.com/images/G/31/x-locale/common/transparent-pixel._V192234675_.gif,,,selenium,3
+images_40,images,img,,False,True,False,False,,,,http://g-ecx.images-amazon.com/images/G/31/x-locale/common/transparent-pixel._V192234675_.gif,,,selenium,2
+images_41,images,img,,False,True,False,False,,,,http://g-ecx.images-amazon.com/images/G/31/x-locale/common/transparent-pixel._V192234675_.gif,,,selenium,2
+images_42,images,img,,False,True,False,False,,,,http://g-ecx.images-amazon.com/images/G/31/x-locale/common/transparent-pixel._V192234675_.gif,,,selenium,2
+images_43,images,img,,True,True,False,False,,,,http://g-ecx.images-amazon.com/images/G/31/gno/images/general/navAmazonLogoFooter._V391206769_.gif,amazon.in,,selenium,3
+headings_0,headings,h2,Bestsellers,True,True,False,False,,,,,,,selenium,2
+headings_1,headings,h2,Explore Genres in Books,True,True,False,False,,,,,,,selenium,2
+headings_2,headings,h2,Explore Genres in Movies & TV,True,True,False,False,,,,,,,selenium,2
+headings_3,headings,h2,What Other Customers Are Looking At Right Now,True,True,False,False,,,,,,,selenium,2
+headings_4,headings,h2,Books Bestsellers,True,True,False,False,,,,,,,selenium,2
+headings_5,headings,h2,About Us,True,True,False,False,,,,,,,selenium,2
+links_0,links,a,,True,True,False,False,,,,,,,webdriver,3
+links_1,links,a,Amazon,True,True,True,True,nav-logo,nav_a nav-sprite,http://www.amazon.in/,,Amazon,,webdriver,8
+links_2,links,a,Your Amazon.in,True,True,True,True,nav-your-amazon,nav_a,http://www.amazon.in/gp/yourstore/home,,,,webdriver,8
+links_3,links,a,Help,True,True,False,True,,nav_a,http://www.amazon.in/gp/help/customer/display.html...,,,,webdriver,5
+links_4,links,a,Contact Us,True,True,False,True,,nav_a,http://www.amazon.in/gp/help/contact-us/general-qu...,,,,webdriver,5
+links_5,links,a,"Shop by
+Department",True,True,True,True,nav-shop-all-button,nav_a nav-button-outer nav-menu-inactive,http://www.amazon.in/gp/site-directory,,Shop By Department,,webdriver,8
+links_6,links,a,"Hello. Sign in
+Your Account",True,True,True,True,nav-your-account,nav_a nav-button-outer nav-menu-inactive,https://www.amazon.in/ap/signin?_encoding=UTF8&ope...,,Your Account,,webdriver,8
+links_7,links,a,"Cart
+0",True,True,True,True,nav-cart,nav_a nav-button-outer nav-menu-inactive,http://www.amazon.in/gp/cart/view.html,,Shopping Cart,,webdriver,8
+links_8,links,a,"Wish
+List",True,True,True,True,nav-wishlist,nav_a nav-button-outer nav-menu-inactive,http://www.amazon.in/gp/registry/wishlist,,Wish List,,webdriver,8
+links_9,links,a,,True,True,False,True,,nav_a,,,,,webdriver,5
+links_10,links,a,,True,True,False,True,,nav_a,,,,,webdriver,5
+links_11,links,a,,True,True,False,True,,nav_a,,,,,webdriver,5
+links_12,links,a,Movies & TV,True,True,False,False,,,http://www.amazon.in/gp/bestsellers/dvd,,,,webdriver,3
+links_13,links,a,,True,True,False,False,,,http://www.amazon.in/Kai-Che-Sushant-Singh-Rajput/...,,,Kai Po Che,webdriver,3
+links_14,links,a,Kai Po Che,True,True,False,True,,titleLink,http://www.amazon.in/Kai-Che-Sushant-Singh-Rajput/...,,,Kai Po Che,webdriver,5
+links_15,links,a,,True,True,False,False,,,http://www.amazon.in/Student-Year-Sidhart-Malhotra...,,,Student of the Year,webdriver,3
+links_16,links,a,Student of the Year,True,True,False,True,,titleLink,http://www.amazon.in/Student-Year-Sidhart-Malhotra...,,,Student of the Year,webdriver,5
+links_17,links,a,,True,True,False,False,,,http://www.amazon.in/Barfi-Ranbir-Kapoor/dp/B00A48...,,,Barfi!,webdriver,3
+links_18,links,a,Barfi!,True,True,False,True,,titleLink,http://www.amazon.in/Barfi-Ranbir-Kapoor/dp/B00A48...,,,Barfi!,webdriver,5
+links_19,links,a,,True,True,False,False,,,http://www.amazon.in/Lion-King-Matthew-Broderick/d...,,,Lion King,webdriver,3
+links_20,links,a,Lion King,True,True,False,True,,titleLink,http://www.amazon.in/Lion-King-Matthew-Broderick/d...,,,Lion King,webdriver,5
+links_21,links,a,,True,True,False,False,,,http://www.amazon.in/Jab-Tak-Jaan-Shahrukh-Khan/dp...,,,Jab Tak Hai Jaan,webdriver,3
+links_22,links,a,Jab Tak Hai Jaan,True,True,False,True,,titleLink,http://www.amazon.in/Jab-Tak-Jaan-Shahrukh-Khan/dp...,,,Jab Tak Hai Jaan,webdriver,5
+links_23,links,a,See all bestsellers in Movies & TV,True,True,False,False,,,http://www.amazon.in/gp/bestsellers/dvd,,,,webdriver,3
+links_24,links,a,,True,True,False,True,,nav_a nav_item,http://www.amazon.in/Books/b?ie=UTF8&node=97638903...,,,,webdriver,5
+links_25,links,a,,True,True,False,True,,nav_a nav_item,http://www.amazon.in/gp/bestsellers/books,,,,webdriver,5
+links_26,links,a,,True,True,False,True,,nav_a nav_item,http://www.amazon.in/gp/new-releases/books,,,,webdriver,5
+links_27,links,a,,True,True,False,True,,nav_a nav_item,http://www.amazon.in/audio-books/b?ie=UTF8&node=18...,,,,webdriver,5
+links_28,links,a,,True,True,False,True,,nav_a nav_item,http://www.amazon.in/b?ie=UTF8&node=1890195031,,,,webdriver,5
+links_29,links,a,,True,True,False,True,,nav_a nav_item,http://www.amazon.in/literature-fiction-books/b?ie...,,,,webdriver,5
+links_30,links,a,,True,True,False,True,,nav_a nav_item,http://www.amazon.in/children-books/b?ie=UTF8&node...,,,,webdriver,5
+links_31,links,a,,True,True,False,True,,nav_a nav_item,http://www.amazon.in/digital-media-books/b?ie=UTF8...,,,,webdriver,5
+links_32,links,a,,True,True,False,True,,nav_a nav_item,http://www.amazon.in/business-economics-books/b?ie...,,,,webdriver,5
+links_33,links,a,,True,True,False,True,,nav_a nav_item,http://www.amazon.in/biographies/b?ie=UTF8&node=13...,,,,webdriver,5
+links_34,links,a,,True,True,False,True,,nav_a nav_item,http://www.amazon.in/movies-tv-shows/b?ie=UTF8&nod...,,,,webdriver,5
+links_35,links,a,,True,True,False,True,,nav_a nav_item,http://www.amazon.in/gp/bestsellers/dvd,,,,webdriver,5
+links_36,links,a,,True,True,False,True,,nav_a nav_item,http://www.amazon.in/gp/new-releases/dvd,,,,webdriver,5
+links_37,links,a,,True,True,False,True,,nav_a nav_item,http://www.amazon.in/s?ie=UTF8&page=1&rh=n%3A97641...,,,,webdriver,5
+links_38,links,a,,True,True,False,True,,nav_a nav_item,http://www.amazon.in/s?ie=UTF8&page=1&rh=n%3A97641...,,,,webdriver,5
+links_39,links,a,,True,True,False,True,,nav_a nav_item,http://www.amazon.in/blu-ray/b?ie=UTF8&node=157540...,,,,webdriver,5
+links_40,links,a,,True,True,False,True,,nav_a nav_item,http://www.amazon.in/tv-shows/b?ie=UTF8&node=13754...,,,,webdriver,5
+links_41,links,a,,True,True,False,True,,nav_a nav_item,http://www.amazon.in/s?ie=UTF8&page=1&rh=n%3A97641...,,,,webdriver,5
+links_42,links,a,,True,True,False,True,,nav_a nav_item,http://www.amazon.in/s?ie=UTF8&page=1&rh=n%3A97641...,,,,webdriver,5
+links_43,links,a,,True,True,False,True,,nav_a nav_item,http://www.amazon.in/s?ie=UTF8&page=1&rh=n%3A97641...,,,,webdriver,5
+links_44,links,a,,True,True,False,True,,nav_a,http://www.amazon.in/gp/feature.html?ie=UTF8&docId...,,,,webdriver,5
+links_45,links,a,,True,True,False,True,,nav_a,http://www.amazon.in/gp/site-directory,,,,webdriver,5
+links_46,links,a,,True,True,False,True,,nav-action-button nav-sprite,https://www.amazon.in/ap/signin?_encoding=UTF8&ope...,,,,webdriver,5
+links_47,links,a,,True,True,False,True,,nav_a,https://www.amazon.in/ap/register?_encoding=UTF8&o...,,,,webdriver,5
+links_48,links,a,,True,True,False,True,,nav_a nav_a,https://www.amazon.in/gp/css/homepage.html,,,,webdriver,5
+links_49,links,a,,True,True,True,True,nav_prefetch_yourorders,nav_a nav_a,https://www.amazon.in/gp/css/order-history,,,,webdriver,8
+inputs_0,inputs,input,,True,True,True,False,twotabsearchtextbox,,,,,Search For,webdriver,7
+inputs_1,inputs,input,,True,True,False,True,,nav-submit-input,,,,Go,webdriver,6

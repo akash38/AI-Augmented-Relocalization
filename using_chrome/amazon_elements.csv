@@ -1,0 +1,131 @@
+element_id,element_type,tag_name,text,is_displayed,attributes
+navigation_links_0,navigation_links,a,Amazon,True,"{'id': 'nav-logo', 'class': 'nav_a nav-sprite', 'href': 'http://www.amazon.in/', 'alt': 'Amazon'}"
+navigation_links_1,navigation_links,a,Your Amazon.in,True,"{'id': 'nav-your-amazon', 'class': 'nav_a', 'href': 'http://www.amazon.in/gp/yourstore/home'}"
+navigation_links_2,navigation_links,a,Help,True,"{'class': 'nav_a', 'href': 'http://www.amazon.in/gp/help/customer/display.html?ie=UTF8&nodeId=200507590'}"
+navigation_links_3,navigation_links,a,Contact Us,True,"{'class': 'nav_a', 'href': 'http://www.amazon.in/gp/help/contact-us/general-questions.html'}"
+navigation_links_4,navigation_links,a,"Shop by
+Department",True,"{'id': 'nav-shop-all-button', 'class': 'nav_a nav-button-outer nav-menu-inactive', 'href': 'http://www.amazon.in/gp/site-directory', 'alt': 'Shop By Department'}"
+navigation_links_5,navigation_links,a,"Hello. Sign in
+Your Account",True,"{'id': 'nav-your-account', 'class': 'nav_a nav-button-outer nav-menu-inactive', 'href': 'https://www.amazon.in/ap/signin?_encoding=UTF8&openid.assoc_handle=inflex&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.mode=checkid_setup&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0&openid.ns.pape=http%3A%2F%2Fspecs.openid.net%2Fextensions%2Fpape%2F1.0&openid.pape.max_auth_age=0&openid.return_to=https%3A%2F%2Fwww.amazon.in%2Fgp%2Fcss%2Fhomepage.html%3Fie%3DUTF8%26ref_%3Dgno_yam_ya', 'alt': 'Your Account'}"
+navigation_links_6,navigation_links,a,"Cart
+0",True,"{'id': 'nav-cart', 'class': 'nav_a nav-button-outer nav-menu-inactive', 'href': 'http://www.amazon.in/gp/cart/view.html', 'alt': 'Shopping Cart'}"
+navigation_links_7,navigation_links,a,"Wish
+List",True,"{'id': 'nav-wishlist', 'class': 'nav_a nav-button-outer nav-menu-inactive', 'href': 'http://www.amazon.in/gp/registry/wishlist', 'alt': 'Wish List'}"
+navigation_links_8,navigation_links,a,,False,{'class': 'nav_a'}
+navigation_links_9,navigation_links,a,,False,{'class': 'nav_a'}
+navigation_links_10,navigation_links,a,,False,{'class': 'nav_a'}
+navigation_links_11,navigation_links,a,,False,"{'class': 'nav_a nav_item', 'href': 'http://www.amazon.in/Books/b?ie=UTF8&node=976389031'}"
+navigation_links_12,navigation_links,a,,False,"{'class': 'nav_a nav_item', 'href': 'http://www.amazon.in/gp/bestsellers/books'}"
+navigation_links_13,navigation_links,a,,False,"{'class': 'nav_a nav_item', 'href': 'http://www.amazon.in/gp/new-releases/books'}"
+navigation_links_14,navigation_links,a,,False,"{'class': 'nav_a nav_item', 'href': 'http://www.amazon.in/audio-books/b?ie=UTF8&node=1890215031'}"
+navigation_links_15,navigation_links,a,,False,"{'class': 'nav_a nav_item', 'href': 'http://www.amazon.in/b?ie=UTF8&node=1890195031'}"
+navigation_links_16,navigation_links,a,,False,"{'class': 'nav_a nav_item', 'href': 'http://www.amazon.in/literature-fiction-books/b?ie=UTF8&node=1318157031'}"
+navigation_links_17,navigation_links,a,,False,"{'class': 'nav_a nav_item', 'href': 'http://www.amazon.in/children-books/b?ie=UTF8&node=1318073031'}"
+navigation_links_18,navigation_links,a,,False,"{'class': 'nav_a nav_item', 'href': 'http://www.amazon.in/digital-media-books/b?ie=UTF8&node=1318105031'}"
+navigation_links_19,navigation_links,a,,False,"{'class': 'nav_a nav_item', 'href': 'http://www.amazon.in/business-economics-books/b?ie=UTF8&node=1318068031'}"
+navigation_links_20,navigation_links,a,,False,"{'class': 'nav_a nav_item', 'href': 'http://www.amazon.in/biographies/b?ie=UTF8&node=1318064031'}"
+navigation_links_21,navigation_links,a,,False,"{'class': 'nav_a nav_item', 'href': 'http://www.amazon.in/movies-tv-shows/b?ie=UTF8&node=976416031'}"
+navigation_links_22,navigation_links,a,,False,"{'class': 'nav_a nav_item', 'href': 'http://www.amazon.in/gp/bestsellers/dvd'}"
+navigation_links_23,navigation_links,a,,False,"{'class': 'nav_a nav_item', 'href': 'http://www.amazon.in/gp/new-releases/dvd'}"
+navigation_links_24,navigation_links,a,,False,"{'class': 'nav_a nav_item', 'href': 'http://www.amazon.in/s?ie=UTF8&page=1&rh=n%3A976416031%2Cp_n_feature_browse-bin%3A1467584031'}"
+navigation_links_25,navigation_links,a,,False,"{'class': 'nav_a nav_item', 'href': 'http://www.amazon.in/s?ie=UTF8&page=1&rh=n%3A976416031%2Cp_n_feature_browse-bin%3A1467559031'}"
+navigation_links_26,navigation_links,a,,False,"{'class': 'nav_a nav_item', 'href': 'http://www.amazon.in/blu-ray/b?ie=UTF8&node=1575405031'}"
+navigation_links_27,navigation_links,a,,False,"{'class': 'nav_a nav_item', 'href': 'http://www.amazon.in/tv-shows/b?ie=UTF8&node=1375485031'}"
+navigation_links_28,navigation_links,a,,False,"{'class': 'nav_a nav_item', 'href': 'http://www.amazon.in/s?ie=UTF8&page=1&rh=n%3A976416031%2Cp_n_theme_browse-bin%3A1467591031'}"
+navigation_links_29,navigation_links,a,,False,"{'class': 'nav_a nav_item', 'href': 'http://www.amazon.in/s?ie=UTF8&page=1&rh=n%3A976416031%2Cp_n_theme_browse-bin%3A1467606031'}"
+navigation_links_30,navigation_links,a,,False,"{'class': 'nav_a nav_item', 'href': 'http://www.amazon.in/s?ie=UTF8&page=1&rh=n%3A976416031%2Cp_n_theme_browse-bin%3A1467593031'}"
+navigation_links_31,navigation_links,a,,False,"{'class': 'nav_a', 'href': 'http://www.amazon.in/gp/feature.html?ie=UTF8&docId=1000719823'}"
+navigation_links_32,navigation_links,a,,False,"{'class': 'nav_a', 'href': 'http://www.amazon.in/gp/site-directory'}"
+navigation_links_33,navigation_links,a,,False,"{'class': 'nav-action-button nav-sprite', 'href': 'https://www.amazon.in/ap/signin?_encoding=UTF8&openid.assoc_handle=inflex&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.mode=checkid_setup&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0&openid.ns.pape=http%3A%2F%2Fspecs.openid.net%2Fextensions%2Fpape%2F1.0&openid.pape.max_auth_age=0&openid.return_to=https%3A%2F%2Fwww.amazon.in%2Fgp%2Fyourstore%2Fhome%3Fie%3DUTF8%26ref_%3Dgno_signin'}"
+navigation_links_34,navigation_links,a,,False,"{'class': 'nav_a', 'href': 'https://www.amazon.in/ap/register?_encoding=UTF8&openid.assoc_handle=inflex&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.mode=checkid_setup&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0&openid.ns.pape=http%3A%2F%2Fspecs.openid.net%2Fextensions%2Fpape%2F1.0&openid.pape.max_auth_age=0&openid.return_to=https%3A%2F%2Fwww.amazon.in%2Fgp%2Fyourstore%2Fhome%3Fie%3DUTF8%26ref_%3Dgno_newcust'}"
+navigation_links_35,navigation_links,a,,False,"{'class': 'nav_a nav_a', 'href': 'https://www.amazon.in/gp/css/homepage.html'}"
+navigation_links_36,navigation_links,a,,False,"{'id': 'nav_prefetch_yourorders', 'class': 'nav_a nav_a', 'href': 'https://www.amazon.in/gp/css/order-history'}"
+navigation_links_37,navigation_links,a,,False,"{'class': 'nav_a nav_a', 'href': 'http://www.amazon.in/gp/registry/wishlist'}"
+navigation_links_38,navigation_links,a,,False,"{'class': 'nav_a nav_a', 'href': 'http://www.amazon.in/gp/yourstore'}"
+navigation_links_39,navigation_links,a,,False,"{'class': 'nav_a', 'href': 'https://www.amazon.in/ap/signin?_encoding=UTF8&openid.assoc_handle=inflex&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.mode=checkid_setup&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0&openid.ns.pape=http%3A%2F%2Fspecs.openid.net%2Fextensions%2Fpape%2F1.0&openid.pape.max_auth_age=0&openid.return_to=https%3A%2F%2Fwww.amazon.in%2Fgp%2Fyourstore%2Fhome%3Fie%3DUTF8%26ref_%3Dgno_signin_cart'}"
+navigation_links_40,navigation_links,a,,False,"{'class': 'nav_a', 'href': 'http://www.amazon.in/gp/cart/view.html?ie=UTF8&hasWorkingJavascript=1'}"
+navigation_links_41,navigation_links,a,,False,"{'class': 'nav_a nav-try-again', 'href': 'javascript:void(0);'}"
+navigation_links_42,navigation_links,a,,False,"{'id': 'nav-cart-menu-button', 'class': 'nav-action-button nav-sprite', 'href': 'http://www.amazon.in/gp/cart/view.html?ie=UTF8&hasWorkingJavascript=1'}"
+navigation_links_43,navigation_links,a,,False,"{'class': 'nav_a nav_a', 'href': 'http://www.amazon.in/gp/wishlist'}"
+navigation_links_44,navigation_links,a,,False,"{'class': 'nav_a nav_a', 'href': 'http://www.amazon.in/gp/registry/search.html?ie=UTF8&type=wishlist'}"
+navigation_links_45,navigation_links,a,,False,"{'class': 'nav_a nav_a', 'href': 'http://www.amazon.in/wishlist/universal'}"
+navigation_links_46,navigation_links,a,About Us,True,{'href': 'http://www.amazon.in/b?ie=UTF8&node=1592138031'}
+navigation_links_47,navigation_links,a,Careers,True,{'href': 'http://india.amazon.com/'}
+navigation_links_48,navigation_links,a,Press Releases,True,{'href': 'http://www.amazon.in/b?ie=UTF8&node=1592137031'}
+navigation_links_49,navigation_links,a,Sell on Amazon,True,{'href': 'http://services.amazon.in/'}
+navigation_links_50,navigation_links,a,Your Account,True,{'href': 'http://www.amazon.in/gp/css/homepage.html'}
+navigation_links_51,navigation_links,a,Delivery Speeds & Charges,True,{'href': 'http://www.amazon.in/gp/help/customer/display.html?ie=UTF8&nodeId=200534000'}
+navigation_links_52,navigation_links,a,Returns Are Easy,True,{'href': 'http://www.amazon.in/gp/css/returns/homepage.html'}
+navigation_links_53,navigation_links,a,Shop with Confidence,True,{'href': 'http://www.amazon.in/gp/help/customer/display.html?ie=UTF8&nodeId=201083470'}
+navigation_links_54,navigation_links,a,Help,True,{'href': 'http://www.amazon.in/gp/help/customer/display.html?ie=UTF8&nodeId=200507590'}
+navigation_links_55,navigation_links,a,,True,{'href': 'http://www.amazon.in/'}
+navigation_links_56,navigation_links,a,Brazil,True,{'href': 'http://www.amazon.com.br/'}
+navigation_links_57,navigation_links,a,Canada,True,{'href': 'http://www.amazon.ca/'}
+navigation_links_58,navigation_links,a,China,True,{'href': 'http://www.amazon.cn/'}
+navigation_links_59,navigation_links,a,France,True,{'href': 'http://www.amazon.fr/'}
+navigation_links_60,navigation_links,a,Germany,True,{'href': 'http://www.amazon.de/'}
+navigation_links_61,navigation_links,a,Italy,True,{'href': 'http://www.amazon.it/'}
+navigation_links_62,navigation_links,a,Japan,True,{'href': 'http://www.amazon.co.jp/'}
+navigation_links_63,navigation_links,a,Spain,True,{'href': 'http://www.amazon.es/'}
+navigation_links_64,navigation_links,a,United Kingdom,True,{'href': 'http://www.amazon.co.uk/'}
+navigation_links_65,navigation_links,a,United States,True,{'href': 'http://www.amazon.com/'}
+navigation_links_66,navigation_links,a,AbeBooks,True,{'href': 'http://www.abebooks.com/'}
+navigation_links_67,navigation_links,a,Audible,True,{'href': 'http://www.audible.com/'}
+navigation_links_68,navigation_links,a,DPReview,True,{'href': 'http://www.dpreview.in/'}
+navigation_links_69,navigation_links,a,IMDb,True,{'href': 'http://www.imdb.in/'}
+navigation_links_70,navigation_links,a,Junglee,True,{'href': 'http://www.junglee.com/'}
+navigation_links_71,navigation_links,a,MYHABIT,True,{'href': 'http://www.myhabit.com/'}
+navigation_links_72,navigation_links,a,Shopbop,True,{'href': 'http://www.shopbop.com/'}
+navigation_links_73,navigation_links,a,Conditions of Use & Sale,True,{'href': 'http://www.amazon.in/gp/help/customer/display.html?ie=UTF8&nodeId=200545940'}
+navigation_links_74,navigation_links,a,Privacy Notice,True,{'href': 'http://www.amazon.in/gp/help/customer/display.html?ie=UTF8&nodeId=200534380'}
+buttons_0,buttons,input,,True,"{'class': 'nav-submit-input', 'type': 'submit', 'title': 'Go'}"
+images_0,images,img,,False,{'src': 'http://g-ecx.images-amazon.com/images/G/31/gno/beacon/BeaconSprite-IN-02._V393500306_.png'}
+images_1,images,img,,False,"{'id': 'nav_trans_pixel', 'src': 'http://g-ecx.images-amazon.com/images/G/31/x-locale/common/transparent-pixel._V386942716_.gif'}"
+images_2,images,img,,True,"{'src': 'http://g-ecx.images-amazon.com/images/G/31/img13/rcx-events/right-column/Free_Shipping_R1_300x120._V383716983_.jpg', 'alt': 'Free Delivery promotion on items fulfilled by Amazon for a limited period'}"
+images_3,images,img,,True,"{'src': 'http://g-ecx.images-amazon.com/images/G/31/img13/books/in_books_02-05-2013_indian-authors_300-final._V385592944_.png', 'alt': 'Explore Indian Writing'}"
+images_4,images,img,,True,"{'src': 'http://g-ecx.images-amazon.com/images/G/31/img13/movies-tv/2013-05/in_dvd_07-05-2013_bollywood_300._V385756415_.png', 'alt': 'Indian Cinema - Bollywood Classics'}"
+images_5,images,img,,True,"{'src': 'http://ecx.images-amazon.com/images/I/418rgzvYpdL._SL75_.jpg', 'alt': 'Kai Po'}"
+images_6,images,img,,True,{'src': 'http://g-ecx.images-amazon.com/images/G/31/video/icons/dvd._V138349022_.gif'}
+images_7,images,img,,True,"{'src': 'http://ecx.images-amazon.com/images/I/51N38pEEi%2BL._SL75_.jpg', 'alt': 'Student of'}"
+images_8,images,img,,True,{'src': 'http://g-ecx.images-amazon.com/images/G/31/video/icons/dvd._V138349022_.gif'}
+images_9,images,img,,True,"{'src': 'http://ecx.images-amazon.com/images/I/41gfLL9IQdL._SL75_.jpg', 'alt': 'Barfi '}"
+images_10,images,img,,True,{'src': 'http://g-ecx.images-amazon.com/images/G/31/video/icons/dvd._V138349022_.gif'}
+images_11,images,img,,True,"{'src': 'http://ecx.images-amazon.com/images/I/41MqCdyhQ%2BL._SL75_.jpg', 'alt': 'Lion King'}"
+images_12,images,img,,True,{'src': 'http://g-ecx.images-amazon.com/images/G/31/video/icons/dvd._V138349022_.gif'}
+images_13,images,img,,True,"{'src': 'http://ecx.images-amazon.com/images/I/31bmjZhr2KL._SL75_.jpg', 'alt': 'Jab Tak'}"
+images_14,images,img,,True,{'src': 'http://g-ecx.images-amazon.com/images/G/31/video/icons/dvd._V138349022_.gif'}
+images_15,images,img,,True,"{'src': 'http://g-ecx.images-amazon.com/images/G/31/img13/books/SITB_Education_31-05-2013_roto_amended._V383676830_.png', 'alt': 'Search Inside the Book'}"
+images_16,images,img,,True,"{'src': 'http://g-ecx.images-amazon.com/images/G/31/img13/rcx-events/bunkbed/ShopWithConfidencetick_660x180._V383543617_.jpg', 'alt': 'Shop with Confidence'}"
+images_17,images,img,,True,"{'src': 'http://g-ecx.images-amazon.com/images/G/31/img13/books/asinfaceouts/in_books_29-05-13_HP-1_120._SL120_V383013810_.png', 'alt': 'Literature & Fiction'}"
+images_18,images,img,,True,"{'src': 'http://g-ecx.images-amazon.com/images/G/31/img13/books/asinfaceouts/in_books_29-05-13_HP-2_120._SL120_V383013775_.png', 'alt': 'Biographies & True...'}"
+images_19,images,img,,True,"{'src': 'http://g-ecx.images-amazon.com/images/G/31/img13/books/asinfaceouts/in_books_29-05-13_HP-3_120._SL120_V383013811_.png', 'alt': ""Children's Books""}"
+images_20,images,img,,False,"{'src': 'http://g-ecx.images-amazon.com/images/G/31/img13/books/asinfaceouts/in_books_29-05-13_HP-4_120._SL120_V383013813_.png', 'alt': 'Business & Economics'}"
+images_21,images,img,,False,"{'src': 'http://g-ecx.images-amazon.com/images/G/31/img13/books/asinfaceouts/in_books_29-05-13_HP-5_120._SL120_V383013815_.png', 'alt': 'Computing & Digital...'}"
+images_22,images,img,,False,"{'src': 'http://g-ecx.images-amazon.com/images/G/31/img13/books/asinfaceouts/in_books_29-05-13_HP-6_120._SL120_V383013814_.png', 'alt': 'Indian Writing'}"
+images_23,images,img,,True,"{'src': 'http://g-ecx.images-amazon.com/images/G/31/img13/movies-tv/2013-05/120_3._SL120_V383387720_.png', 'alt': 'Action in Hindi'}"
+images_24,images,img,,True,"{'src': 'http://g-ecx.images-amazon.com/images/G/31/img13/movies-tv/2013-05/120_4._SL120_V383387719_.png', 'alt': 'Comedy in Hindi'}"
+images_25,images,img,,True,"{'src': 'http://g-ecx.images-amazon.com/images/G/31/img13/movies-tv/2013-05/Hindi_Romance._SL120_V383438381_.jpg', 'alt': 'Romance in Hindi'}"
+images_26,images,img,,False,"{'src': 'http://g-ecx.images-amazon.com/images/G/31/img13/movies-tv/2013-05/120_2._SL120_V383387722_.png', 'alt': 'Action in English'}"
+images_27,images,img,,False,"{'src': 'http://g-ecx.images-amazon.com/images/G/31/img13/movies-tv/2013-05/120_5._SL120_V383387719_.png', 'alt': 'Comedy in English'}"
+images_28,images,img,,False,"{'src': 'http://g-ecx.images-amazon.com/images/G/31/img13/movies-tv/2013-05/120_6._SL120_V383387721_.png', 'alt': 'Crime & Thriller...'}"
+images_29,images,img,,True,"{'src': 'http://ecx.images-amazon.com/images/I/51WmNgCQdkL._SL500_PIsitb-sticker-arrow-big,TopRight,35,-73_SL135_OU31_.jpg'}"
+images_30,images,img,,True,{'src': 'http://ecx.images-amazon.com/images/I/41RHOWxoPWL._SL135_.jpg'}
+images_31,images,img,,True,"{'src': 'http://ecx.images-amazon.com/images/I/51EPwZifjvL._SL500_PIsitb-sticker-arrow-big,TopRight,35,-73_SL135_OU31_.jpg'}"
+images_32,images,img,,True,{'src': 'http://g-ecx.images-amazon.com/images/G/31/x-locale/common/transparent-pixel._V192234675_.gif'}
+images_33,images,img,,False,{'src': 'http://g-ecx.images-amazon.com/images/G/31/x-locale/common/transparent-pixel._V192234675_.gif'}
+images_34,images,img,,False,{'src': 'http://g-ecx.images-amazon.com/images/G/31/x-locale/common/transparent-pixel._V192234675_.gif'}
+images_35,images,img,,False,{'src': 'http://g-ecx.images-amazon.com/images/G/31/x-locale/common/transparent-pixel._V192234675_.gif'}
+images_36,images,img,,True,{'src': 'http://ecx.images-amazon.com/images/I/31Xac3XtwNL._SL135_.jpg'}
+images_37,images,img,,True,{'src': 'http://ecx.images-amazon.com/images/I/51sqSZ1beML._SL135_.jpg'}
+images_38,images,img,,True,{'src': 'http://ecx.images-amazon.com/images/I/21kHaGlRNIL._SL135_.jpg'}
+images_39,images,img,,True,{'src': 'http://g-ecx.images-amazon.com/images/G/31/x-locale/common/transparent-pixel._V192234675_.gif'}
+images_40,images,img,,False,{'src': 'http://g-ecx.images-amazon.com/images/G/31/x-locale/common/transparent-pixel._V192234675_.gif'}
+images_41,images,img,,False,{'src': 'http://g-ecx.images-amazon.com/images/G/31/x-locale/common/transparent-pixel._V192234675_.gif'}
+images_42,images,img,,False,{'src': 'http://g-ecx.images-amazon.com/images/G/31/x-locale/common/transparent-pixel._V192234675_.gif'}
+images_43,images,img,,True,"{'src': 'http://g-ecx.images-amazon.com/images/G/31/gno/images/general/navAmazonLogoFooter._V391206769_.gif', 'alt': 'amazon.in'}"
+headings_0,headings,h2,Bestsellers,True,{}
+headings_1,headings,h2,Explore Genres in Books,True,{}
+headings_2,headings,h2,Explore Genres in Movies & TV,True,{}
+headings_3,headings,h2,What Other Customers Are Looking At Right Now,True,{}
+headings_4,headings,h2,Books Bestsellers,True,{}
+headings_5,headings,h2,About Us,True,{}

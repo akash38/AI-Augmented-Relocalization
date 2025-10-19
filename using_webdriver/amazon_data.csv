@@ -1,0 +1,107 @@
+element_id,element_type,tag_name,text,attributes
+links_0,links,a,,{'name': 'top'}
+links_1,links,a,Amazon,"{'id': 'nav-logo', 'class': 'nav_a nav-sprite', 'href': 'http://www.amazon.in/', 'alt': 'Amazon'}"
+links_2,links,a,Your Amazon.in,"{'id': 'nav-your-amazon', 'class': 'nav_a', 'href': 'http://www.amazon.in/gp/yourstore/home'}"
+links_3,links,a,Help,"{'class': 'nav_a', 'href': 'http://www.amazon.in/gp/help/customer/display.html...'}"
+links_4,links,a,Contact Us,"{'class': 'nav_a', 'href': 'http://www.amazon.in/gp/help/contact-us/general-qu...'}"
+links_5,links,a,"Shop by
+Department","{'id': 'nav-shop-all-button', 'class': 'nav_a nav-button-outer nav-menu-inactive', 'href': 'http://www.amazon.in/gp/site-directory', 'alt': 'Shop By Department'}"
+links_6,links,a,"Hello. Sign in
+Your Account","{'id': 'nav-your-account', 'class': 'nav_a nav-button-outer nav-menu-inactive', 'href': 'https://www.amazon.in/ap/signin?_encoding=UTF8&ope...', 'alt': 'Your Account'}"
+links_7,links,a,"Cart
+0","{'id': 'nav-cart', 'class': 'nav_a nav-button-outer nav-menu-inactive', 'href': 'http://www.amazon.in/gp/cart/view.html', 'alt': 'Shopping Cart'}"
+links_8,links,a,"Wish
+List","{'id': 'nav-wishlist', 'class': 'nav_a nav-button-outer nav-menu-inactive', 'href': 'http://www.amazon.in/gp/registry/wishlist', 'alt': 'Wish List'}"
+links_9,links,a,,{'class': 'nav_a'}
+links_10,links,a,,{'class': 'nav_a'}
+links_11,links,a,,{'class': 'nav_a'}
+links_12,links,a,Movies & TV,{'href': 'http://www.amazon.in/gp/bestsellers/dvd'}
+links_13,links,a,,"{'href': 'http://www.amazon.in/Kai-Che-Sushant-Singh-Rajput/...', 'title': 'Kai Po Che'}"
+links_14,links,a,Kai Po Che,"{'class': 'titleLink', 'href': 'http://www.amazon.in/Kai-Che-Sushant-Singh-Rajput/...', 'title': 'Kai Po Che'}"
+links_15,links,a,,"{'href': 'http://www.amazon.in/Student-Year-Sidhart-Malhotra...', 'title': 'Student of the Year'}"
+links_16,links,a,Student of the Year,"{'class': 'titleLink', 'href': 'http://www.amazon.in/Student-Year-Sidhart-Malhotra...', 'title': 'Student of the Year'}"
+links_17,links,a,,"{'href': 'http://www.amazon.in/Barfi-Ranbir-Kapoor/dp/B00A48...', 'title': 'Barfi!'}"
+links_18,links,a,Barfi!,"{'class': 'titleLink', 'href': 'http://www.amazon.in/Barfi-Ranbir-Kapoor/dp/B00A48...', 'title': 'Barfi!'}"
+links_19,links,a,,"{'href': 'http://www.amazon.in/Lion-King-Matthew-Broderick/d...', 'title': 'Lion King'}"
+links_20,links,a,Lion King,"{'class': 'titleLink', 'href': 'http://www.amazon.in/Lion-King-Matthew-Broderick/d...', 'title': 'Lion King'}"
+links_21,links,a,,"{'href': 'http://www.amazon.in/Jab-Tak-Jaan-Shahrukh-Khan/dp...', 'title': 'Jab Tak Hai Jaan'}"
+links_22,links,a,Jab Tak Hai Jaan,"{'class': 'titleLink', 'href': 'http://www.amazon.in/Jab-Tak-Jaan-Shahrukh-Khan/dp...', 'title': 'Jab Tak Hai Jaan'}"
+links_23,links,a,See all bestsellers in Movies & TV,{'href': 'http://www.amazon.in/gp/bestsellers/dvd'}
+links_24,links,a,,"{'class': 'nav_a nav_item', 'href': 'http://www.amazon.in/Books/b?ie=UTF8&node=97638903...'}"
+links_25,links,a,,"{'class': 'nav_a nav_item', 'href': 'http://www.amazon.in/gp/bestsellers/books'}"
+links_26,links,a,,"{'class': 'nav_a nav_item', 'href': 'http://www.amazon.in/gp/new-releases/books'}"
+links_27,links,a,,"{'class': 'nav_a nav_item', 'href': 'http://www.amazon.in/audio-books/b?ie=UTF8&node=18...'}"
+links_28,links,a,,"{'class': 'nav_a nav_item', 'href': 'http://www.amazon.in/b?ie=UTF8&node=1890195031'}"
+links_29,links,a,,"{'class': 'nav_a nav_item', 'href': 'http://www.amazon.in/literature-fiction-books/b?ie...'}"
+links_30,links,a,,"{'class': 'nav_a nav_item', 'href': 'http://www.amazon.in/children-books/b?ie=UTF8&node...'}"
+links_31,links,a,,"{'class': 'nav_a nav_item', 'href': 'http://www.amazon.in/digital-media-books/b?ie=UTF8...'}"
+links_32,links,a,,"{'class': 'nav_a nav_item', 'href': 'http://www.amazon.in/business-economics-books/b?ie...'}"
+links_33,links,a,,"{'class': 'nav_a nav_item', 'href': 'http://www.amazon.in/biographies/b?ie=UTF8&node=13...'}"
+links_34,links,a,,"{'class': 'nav_a nav_item', 'href': 'http://www.amazon.in/movies-tv-shows/b?ie=UTF8&nod...'}"
+links_35,links,a,,"{'class': 'nav_a nav_item', 'href': 'http://www.amazon.in/gp/bestsellers/dvd'}"
+links_36,links,a,,"{'class': 'nav_a nav_item', 'href': 'http://www.amazon.in/gp/new-releases/dvd'}"
+links_37,links,a,,"{'class': 'nav_a nav_item', 'href': 'http://www.amazon.in/s?ie=UTF8&page=1&rh=n%3A97641...'}"
+links_38,links,a,,"{'class': 'nav_a nav_item', 'href': 'http://www.amazon.in/s?ie=UTF8&page=1&rh=n%3A97641...'}"
+links_39,links,a,,"{'class': 'nav_a nav_item', 'href': 'http://www.amazon.in/blu-ray/b?ie=UTF8&node=157540...'}"
+links_40,links,a,,"{'class': 'nav_a nav_item', 'href': 'http://www.amazon.in/tv-shows/b?ie=UTF8&node=13754...'}"
+links_41,links,a,,"{'class': 'nav_a nav_item', 'href': 'http://www.amazon.in/s?ie=UTF8&page=1&rh=n%3A97641...'}"
+links_42,links,a,,"{'class': 'nav_a nav_item', 'href': 'http://www.amazon.in/s?ie=UTF8&page=1&rh=n%3A97641...'}"
+links_43,links,a,,"{'class': 'nav_a nav_item', 'href': 'http://www.amazon.in/s?ie=UTF8&page=1&rh=n%3A97641...'}"
+links_44,links,a,,"{'class': 'nav_a', 'href': 'http://www.amazon.in/gp/feature.html?ie=UTF8&docId...'}"
+links_45,links,a,,"{'class': 'nav_a', 'href': 'http://www.amazon.in/gp/site-directory'}"
+links_46,links,a,,"{'class': 'nav-action-button nav-sprite', 'href': 'https://www.amazon.in/ap/signin?_encoding=UTF8&ope...'}"
+links_47,links,a,,"{'class': 'nav_a', 'href': 'https://www.amazon.in/ap/register?_encoding=UTF8&o...'}"
+links_48,links,a,,"{'class': 'nav_a nav_a', 'href': 'https://www.amazon.in/gp/css/homepage.html'}"
+links_49,links,a,,"{'id': 'nav_prefetch_yourorders', 'class': 'nav_a nav_a', 'href': 'https://www.amazon.in/gp/css/order-history'}"
+images_0,images,img,,{'src': 'http://g-ecx.images-amazon.com/images/G/31/gno/bea...'}
+images_1,images,img,,"{'id': 'nav_trans_pixel', 'src': 'http://g-ecx.images-amazon.com/images/G/31/x-local...'}"
+images_2,images,img,,"{'src': 'http://g-ecx.images-amazon.com/images/G/31/img13/r...', 'alt': 'Free Delivery promotion on items fulfilled by Amaz...'}"
+images_3,images,img,,"{'src': 'http://g-ecx.images-amazon.com/images/G/31/img13/b...', 'alt': 'Explore Indian Writing'}"
+images_4,images,img,,"{'src': 'http://g-ecx.images-amazon.com/images/G/31/img13/m...', 'alt': 'Indian Cinema - Bollywood Classics'}"
+images_5,images,img,,"{'src': 'http://ecx.images-amazon.com/images/I/418rgzvYpdL....', 'alt': 'Kai Po'}"
+images_6,images,img,,{'src': 'http://g-ecx.images-amazon.com/images/G/31/video/i...'}
+images_7,images,img,,"{'src': 'http://ecx.images-amazon.com/images/I/51N38pEEi%2B...', 'alt': 'Student of'}"
+images_8,images,img,,{'src': 'http://g-ecx.images-amazon.com/images/G/31/video/i...'}
+images_9,images,img,,"{'src': 'http://ecx.images-amazon.com/images/I/41gfLL9IQdL....', 'alt': 'Barfi '}"
+images_10,images,img,,{'src': 'http://g-ecx.images-amazon.com/images/G/31/video/i...'}
+images_11,images,img,,"{'src': 'http://ecx.images-amazon.com/images/I/41MqCdyhQ%2B...', 'alt': 'Lion King'}"
+images_12,images,img,,{'src': 'http://g-ecx.images-amazon.com/images/G/31/video/i...'}
+images_13,images,img,,"{'src': 'http://ecx.images-amazon.com/images/I/31bmjZhr2KL....', 'alt': 'Jab Tak'}"
+images_14,images,img,,{'src': 'http://g-ecx.images-amazon.com/images/G/31/video/i...'}
+images_15,images,img,,"{'src': 'http://g-ecx.images-amazon.com/images/G/31/img13/b...', 'alt': 'Search Inside the Book'}"
+images_16,images,img,,"{'src': 'http://g-ecx.images-amazon.com/images/G/31/img13/r...', 'alt': 'Shop with Confidence'}"
+images_17,images,img,,"{'src': 'http://g-ecx.images-amazon.com/images/G/31/img13/b...', 'alt': 'Literature & Fiction'}"
+images_18,images,img,,"{'src': 'http://g-ecx.images-amazon.com/images/G/31/img13/b...', 'alt': 'Biographies & True...'}"
+images_19,images,img,,"{'src': 'http://g-ecx.images-amazon.com/images/G/31/img13/b...', 'alt': ""Children's Books""}"
+images_20,images,img,,"{'src': 'http://g-ecx.images-amazon.com/images/G/31/img13/b...', 'alt': 'Business & Economics'}"
+images_21,images,img,,"{'src': 'http://g-ecx.images-amazon.com/images/G/31/img13/b...', 'alt': 'Computing & Digital...'}"
+images_22,images,img,,"{'src': 'http://g-ecx.images-amazon.com/images/G/31/img13/b...', 'alt': 'Indian Writing'}"
+images_23,images,img,,"{'src': 'http://g-ecx.images-amazon.com/images/G/31/img13/m...', 'alt': 'Action in Hindi'}"
+images_24,images,img,,"{'src': 'http://g-ecx.images-amazon.com/images/G/31/img13/m...', 'alt': 'Comedy in Hindi'}"
+images_25,images,img,,"{'src': 'http://g-ecx.images-amazon.com/images/G/31/img13/m...', 'alt': 'Romance in Hindi'}"
+images_26,images,img,,"{'src': 'http://g-ecx.images-amazon.com/images/G/31/img13/m...', 'alt': 'Action in English'}"
+images_27,images,img,,"{'src': 'http://g-ecx.images-amazon.com/images/G/31/img13/m...', 'alt': 'Comedy in English'}"
+images_28,images,img,,"{'src': 'http://g-ecx.images-amazon.com/images/G/31/img13/m...', 'alt': 'Crime & Thriller...'}"
+images_29,images,img,,{'src': 'http://ecx.images-amazon.com/images/I/51WmNgCQdkL....'}
+images_30,images,img,,{'src': 'http://ecx.images-amazon.com/images/I/41RHOWxoPWL....'}
+images_31,images,img,,{'src': 'http://ecx.images-amazon.com/images/I/51EPwZifjvL....'}
+images_32,images,img,,{'src': 'http://g-ecx.images-amazon.com/images/G/31/x-local...'}
+images_33,images,img,,{'src': 'http://g-ecx.images-amazon.com/images/G/31/x-local...'}
+images_34,images,img,,{'src': 'http://g-ecx.images-amazon.com/images/G/31/x-local...'}
+images_35,images,img,,{'src': 'http://g-ecx.images-amazon.com/images/G/31/x-local...'}
+images_36,images,img,,{'src': 'http://ecx.images-amazon.com/images/I/31Xac3XtwNL....'}
+images_37,images,img,,{'src': 'http://ecx.images-amazon.com/images/I/51sqSZ1beML....'}
+images_38,images,img,,{'src': 'http://ecx.images-amazon.com/images/I/21kHaGlRNIL....'}
+images_39,images,img,,{'src': 'http://g-ecx.images-amazon.com/images/G/31/x-local...'}
+images_40,images,img,,{'src': 'http://g-ecx.images-amazon.com/images/G/31/x-local...'}
+images_41,images,img,,{'src': 'http://g-ecx.images-amazon.com/images/G/31/x-local...'}
+images_42,images,img,,{'src': 'http://g-ecx.images-amazon.com/images/G/31/x-local...'}
+images_43,images,img,,"{'src': 'http://g-ecx.images-amazon.com/images/G/31/gno/ima...', 'alt': 'amazon.in'}"
+inputs_0,inputs,input,,"{'id': 'twotabsearchtextbox', 'name': 'field-keywords', 'type': 'text', 'title': 'Search For'}"
+inputs_1,inputs,input,,"{'class': 'nav-submit-input', 'type': 'submit', 'title': 'Go'}"
+headings_0,headings,h2,Bestsellers,{}
+headings_1,headings,h2,Explore Genres in Books,{}
+headings_2,headings,h2,Explore Genres in Movies & TV,{}
+headings_3,headings,h2,What Other Customers Are Looking At Right Now,{}
+headings_4,headings,h2,Books Bestsellers,{}
+headings_5,headings,h2,About Us,{}
